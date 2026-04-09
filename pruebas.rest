@@ -1,0 +1,47 @@
+POST http://localhost:3000/nuevo
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDgwZWM1M2FkZGY1Yjg3ZjFmNWI5MSIsImlhdCI6MTc3NTc2OTY1Mn0._CSOl-arOB7hkogAg5HBPEkCMmPlWojizr_luwKicsg
+
+{
+  "nombre": "Luna",
+  "tipo": "gato",
+  "edad": 4
+}
+###
+GET http://localhost:3000/mascotas
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDgwZWM1M2FkZGY1Yjg3ZjFmNWI5MSIsImlhdCI6MTc3NTc2OTY1Mn0._CSOl-arOB7hkogAg5HBPEkCMmPlWojizr_luwKicsg
+###
+DELETE http://localhost:3000/borrar/69d8305114d93a2acf1b37fe
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDgwZWM1M2FkZGY1Yjg3ZjFmNWI5MSIsImlhdCI6MTc3NTc2OTY1Mn0._CSOl-arOB7hkogAg5HBPEkCMmPlWojizr_luwKicsg
+###
+PATCH http://localhost:3000/actualizar/69d80ec53adf5b87f1f5b91
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDgwZWM1M2FkZGY1Yjg3ZjFmNWI5MSIsImlhdCI6MTc3NTc2OTY1Mn0._CSOl-arOB7hkogAg5HBPEkCMmPlWojizr_luwKicsg
+
+{
+  "edad": 5
+}
+###
+
+POST http://localhost:3000/login
+Content-Type: application/json
+
+{
+  "usuario": "carlos",
+  "password": "5678"
+}
+###
+
+POST http://localhost:3000/nuevo
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDgzNmRiYmQ4NTZlMjVhZTcyZmQ4NCIsImlhdCI6MTc3NTc3Nzc4M30.dw3ZyrsRwkC7jGnYbO5q-L_uKqMZjD6XwAa2kUpCyGU
+
+{
+  "nombre": "kifi",
+  "tipo": "gato",
+  "edad": 2
+}
+###
+
+GET http://localhost:3000/mascotas
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5ZDgzNmRiYmQ4NTZlMjVhZTcyZmQ4NCIsImlhdCI6MTc3NTc3Nzc4M30.dw3ZyrsRwkC7jGnYbO5q-L_uKqMZjD6XwAa2kUpCyGU
